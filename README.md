@@ -15,12 +15,6 @@ A backend service for the Coin Bounce project.
 - Database integration
 - Scalable backend architecture
 
-## Getting Started
-
-```bash
-npm install
-npm start
-```
 
 ## Status
 
